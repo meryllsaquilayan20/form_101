@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form</title>
+</head>
+<body>
+
+    <h1>Form 101</h1>
+	<label>Full Name:</label><br><p>Toph Beifong</p>
+   
+    <table>
+        <tr>
+            <td>
+                <img src="https://i.pinimg.com/236x/ee/7b/d2/ee7bd29f6dc9558d8effa358d0060ad4.jpg" alt="Toph beifong" width="200">
+            </td>
+	<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+
+       	<td>  
+    	   <iframe width="400" height="200"
+        	src="https://www.youtube.com/embed/5LO9a2__3fc" 
+		title="Tore Up - &quot;Prime&quot; Toph Beifong EDIT" 
+		frameborder="0" 
+		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+		referrerpolicy="strict-origin-when-cross-origin" 
+		allowfullscreen>
+	   </iframe>
+	    </td>
+      </tr>
+    </table>
+
+    <hr>
+
+    <form>
+        <table>
+            <tr>
+                
+                <td>
+                    <label>First Name:</label><br>
+                    <input type="text" name="firstname"><br><br>
+
+                    <label>Last Name:</label><br>
+                    <input type="text" name="lastname"><br><br>
+
+                    <label>Address:</label><br>
+                    <input type="text" name="address"><br><br>
+
+                    <label>Email:</label><br>
+                    <input type="email" name="email"><br><br>
+
+                    <label>Password:</label><br>
+                    <input type="password" name="password"><br><br>
+                </td>
+
+                
+                <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+
+                
+                <td>
+                    <label>Gender:</label><br>
+                    <input type="radio" name="gender" value="male"> Male<br>
+                    <input type="radio" name="gender" value="female"> Female<br><br>
+
+                    <label>Age:</label><br>
+                    <select name="age">
+                        <option value="20">20</option>
+                        <option value="21">21</option>
+                        <option value="22">22</option>
+                        <option value="23">23</option>
+                    </select><br><br>
+
+                    <label>Contact Number:</label><br>
+                    <input type="text" name="contact"><br><br>
+                </td>
+            </tr>
+        </table>
+
+	<hr>
+
+	<table>
+            <tr>
+                
+		<td>
+                    <fieldset>
+            		<legend>Subscription Plan:</legend>
+            		<input type="radio" name="plan" value="basic"> Basic Plan<br>
+            		<input type="radio" name="plan" value="standard"> Standard Plan<br>
+            		<input type="radio" name="plan" value="premium"> Premium Plan<br>
+        	    </fieldset><br>
+		</td>
+		
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+
+		<td>
+        	    <fieldset>
+            		<legend>Internet Topics:</legend>
+            		<input type="radio" name="topic" value="how-it-works"> How the Internet Works<br>
+            		<input type="radio" name="topic" value="programming"> Computer Programming<br>
+            		<input type="radio" name="topic_lang" value="html"> HTML<br>
+            		<input type="radio" name="topic_lang" value="python"> Python<br>
+        	    </fieldset><br>
+		</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <label>Your Feedback:</label><br>
+        <textarea rows="6" cols="60" name="feedback"></textarea><br><br>
+
+        <button type="submit">Done</button>
+
+    </form>
+
+</body>
+</html>
